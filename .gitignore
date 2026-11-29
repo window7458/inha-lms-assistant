@@ -1,0 +1,13 @@
+# 개인 정보 · 비밀 (절대 올리지 않음)
+client_secret*.json
+credentials.json
+token.json
+token.pickle
+my_courses.json
+assignments*.json
+assignments*.txt
+execution_log.txt
+.env
+__pycache__/
+.venv/
+.idea/

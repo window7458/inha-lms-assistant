@@ -1,0 +1,9 @@
+streamlit
+pandas
+beautifulsoup4
+selenium
+webdriver-manager
+schedule
+google-auth
+google-auth-oauthlib
+google-api-python-client
